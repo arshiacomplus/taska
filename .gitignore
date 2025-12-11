@@ -1,0 +1,8 @@
+/vendor/
+.env
+/config/database.php
+/installer/installed.lock
+/content/themes/default/cache/*
+!/content/themes/default/cache/.gitkeep
+*.log
+.DS_Store

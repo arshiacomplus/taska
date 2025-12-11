@@ -1,0 +1,20 @@
+{
+    "name": "arshiacomplus/taska",
+    "description": "Taska is a project management tool inspired by Trello.",
+    "require": {
+        "php": ">=7.4",
+        "eftec/bladeone": "^4.0",
+        "bramus/router": "~1.6"
+    },
+    "autoload": {
+        "psr-4": {
+            "App\\": "app/"
+        },
+        "classmap": [
+            "orm/"
+        ],
+        "files": [
+            "app/Lib/helpers.php"
+        ]
+    }
+}
