@@ -6,7 +6,9 @@ $router->mount('', function() use ($router) {
     $router->before('GET|POST', '/(admin/.*|boards/.*|language/.*|^$)', function() {
         auth_check();
     });
-    $router->get('/', 'App\Controllers\HomeController@index');
+    // $router->get('/', 'App\Controllers\HomeController@index');
+    $router->get('/', 'App\Controllers\AuthController@login');
+
     $router->get('/admin/dashboard', 'App\Controllers\Admin\DashboardController@index');
     $router->get('/boards/{id}', 'App\Controllers\BoardController@show');
     $router->get('/admin/projects', 'App\Controllers\Admin\BoardController@index');
